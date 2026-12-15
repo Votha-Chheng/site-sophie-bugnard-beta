@@ -26,7 +26,7 @@ const InputForm = (props: Props) => {
           type={type} 
           name={name} 
           pattern={pattern} 
-          className={`placeholder:text-xs tablet:placeholder:text-sm placeholder:italic placeholder:opacity-50 text-xs tablet:text-base laptop:text-lg ${className}`} 
+          className={`placeholder:text-xs tablet:placeholder:text-sm placeholder:italic placeholder:opacity-50 text-xs lg:text-lg xl:text-xl font-lato ${className}`} 
           aria-required 
           required 
           placeholder={placeholder}

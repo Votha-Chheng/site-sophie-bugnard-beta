@@ -66,7 +66,7 @@ const ContactForm = (props: Props) => {
                     name='message'
                     required 
                     aria-required 
-                    className={`my-2.5 px-2 whitespace-nowrap text-xs desktop:text-base placeholder:text-sm desktop:placeholder:text-base placeholder:italic placeholder:opacity-50 ${lato.className}`} 
+                    className={`my-2.5 px-2 whitespace-nowrap text-xs desktop:text-base placeholder:text-sm desktop:placeholder:text-base placeholder:italic placeholder:opacity-50 lg:text-lg xl:text-xl ${lato.className}`} 
                     placeholder={raison === "demande de rendez-vous" ? "Précisez votre date et heure souhaitées..." : "Décrivez-nous votre demande de renseignements..."}
                   />
                   {

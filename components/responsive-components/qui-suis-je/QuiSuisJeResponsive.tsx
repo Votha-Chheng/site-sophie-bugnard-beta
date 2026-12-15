@@ -14,7 +14,7 @@ const QuiSuisJeResponsive = (props: Props) => {
         </p>
       </div>
       <div className="w-60 h-66 border-4 mx-auto relative rounded-lg border-brown-logo overflow-x-hidden mb-7.5">
-        <Image src="/jpg/portrait-sophie-bugnard-large.jpeg" fill objectFit="cover" alt="Portrit de Sophie Bugnard, pharmacienne et conseillère en nutrition"/>
+        <Image src="/jpg/portrait-sophie-bugnard-2.jpeg" fill objectFit="cover" alt="Portrit de Sophie Bugnard, pharmacienne et conseillère en nutrition"/>
       </div>
       <ul className="h-auto border-2 border-blue-logo rounded-2xl bg-white font-ysabeau text-base text-justify px-5 py-3 mx-2.5 mb-12 sm:text-lg sm:leading-7">
         <p>Les avantages de ma double expertise font que :</p>

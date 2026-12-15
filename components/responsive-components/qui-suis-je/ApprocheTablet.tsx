@@ -7,8 +7,8 @@ const ApprocheTablet = (props: Props) => {
   return (
     <div className='medium:block hidden hd:hidden relative w-300 mx-auto'>
       <section className="flex mt-16 mb-38 justify-between items-start gap-x-5">
-        <div className="h-fit w-136 border-4 relative rounded-4xl border-brown-logo overflow-hidden">
-          <Image src="/jpg/portrait-sophie-bugnard-large.jpeg" width={488} height={400} alt="Sophie Bugnard, docteure en pharmacie, conseillère en nutrition"/>
+        <div className="h-fit w-147 border-4 relative rounded-4xl border-brown-logo overflow-hidden">
+          <Image src="/jpg/portrait-sophie-bugnard-2.jpeg" width={488} height={400} alt="Sophie Bugnard, docteure en pharmacie, conseillère en nutrition"/>
         </div>
         <article className="flex flex-col gap-y-5 min-w-3/5">
           <div className="relative">
